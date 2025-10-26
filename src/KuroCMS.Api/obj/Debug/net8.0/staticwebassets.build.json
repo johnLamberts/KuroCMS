@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "EsyiSA6jYxbNqVlgKuTpFidgsS3fDOJWOjoQAzszP1E=",
+  "Source": "KuroCMS.Api",
+  "BasePath": "_content/KuroCMS.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

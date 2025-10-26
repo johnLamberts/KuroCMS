@@ -1,0 +1,6 @@
+@KuroCMS.Api_HostAddress = http://localhost:5215
+
+GET {{KuroCMS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

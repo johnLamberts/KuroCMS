@@ -1,0 +1,14 @@
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/bin/Debug/net8.0/KuroCMS.Heart.deps.json
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/bin/Debug/net8.0/KuroCMS.Heart.runtimeconfig.json
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/bin/Debug/net8.0/KuroCMS.Heart.dll
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/bin/Debug/net8.0/KuroCMS.Heart.pdb
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.csproj.AssemblyReference.cache
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.GeneratedMSBuildEditorConfig.editorconfig
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.AssemblyInfoInputs.cache
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.AssemblyInfo.cs
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.csproj.CoreCompileInputs.cache
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.dll
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/refint/KuroCMS.Heart.dll
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.pdb
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/KuroCMS.Heart.genruntimeconfig.cache
+/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/obj/Debug/net8.0/ref/KuroCMS.Heart.dll

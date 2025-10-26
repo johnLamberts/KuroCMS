@@ -17,6 +17,9 @@ public class Post : BaseEntity
 
   // Navigation Props
   public virtual User? Author { get; set; }
+  public virtual ICollection<PostCategory>? PostCategories { get; set; }
+  public virtual ICollection<PostTag>? PostTags { get; set; }
+
 
   public enum PostStatus
   {

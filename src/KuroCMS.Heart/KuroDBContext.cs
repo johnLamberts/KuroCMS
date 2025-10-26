@@ -49,5 +49,16 @@ public class KuroDBContext(DbContextOptions<KuroDBContext> options) : DbContext(
       entity.HasIndex(e => e.Slug).IsUnique();
     });
 
+    // Configure User
+    modelBuilder.Entity<User>(entity =>
+     {
+       entity.HasKey(e => e.Id);
+       entity.Property(e => e.Username).IsRequired().HasMaxLength(100);
+       entity.Property(e => e.Email).IsRequired().HasMaxLength(255);
+       entity.HasIndex(e => e.Username).IsUnique();
+       entity.HasIndex(e => e.Email).IsUnique();
+     });
+
+
   }
 }

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "KuroCMS.Core/1.0.0": {
+        "runtime": {
+          "KuroCMS.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KuroCMS.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

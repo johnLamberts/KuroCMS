@@ -4717,32 +4717,42 @@
     ]
   },
   "packageFolders": {
-    "/home/johnlambert/.nuget/packages/": {}
+    "C:\\Users\\jl.asis\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
+    "C:\\Program Files (x86)\\Progress\\ToolboxNuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/johnlambert/Desktop/cms/src/KuroCMS.Api/KuroCMS.Api.csproj",
+      "projectUniqueName": "C:\\Users\\jl.asis\\KuroCMS\\src\\KuroCMS.Api\\KuroCMS.Api.csproj",
       "projectName": "KuroCMS.Api",
-      "projectPath": "/home/johnlambert/Desktop/cms/src/KuroCMS.Api/KuroCMS.Api.csproj",
-      "packagesPath": "/home/johnlambert/.nuget/packages/",
-      "outputPath": "/home/johnlambert/Desktop/cms/src/KuroCMS.Api/obj/",
+      "projectPath": "C:\\Users\\jl.asis\\KuroCMS\\src\\KuroCMS.Api\\KuroCMS.Api.csproj",
+      "packagesPath": "C:\\Users\\jl.asis\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\jl.asis\\KuroCMS\\src\\KuroCMS.Api\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+        "C:\\Program Files (x86)\\Progress\\ToolboxNuGetPackages"
+      ],
       "configFilePaths": [
-        "/home/johnlambert/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\jl.asis\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Telerik UI for WinForms.config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/KuroCMS.Heart.csproj": {
-              "projectPath": "/home/johnlambert/Desktop/cms/src/KuroCMS.Heart/KuroCMS.Heart.csproj"
+            "C:\\Users\\jl.asis\\KuroCMS\\src\\KuroCMS.Heart\\KuroCMS.Heart.csproj": {
+              "projectPath": "C:\\Users\\jl.asis\\KuroCMS\\src\\KuroCMS.Heart\\KuroCMS.Heart.csproj"
             }
           }
         }
@@ -4751,7 +4761,13 @@
         "warnAsError": [
           "NU1605"
         ]
-      }
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
@@ -4799,7 +4815,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

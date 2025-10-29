@@ -1,11 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "EsyiSA6jYxbNqVlgKuTpFidgsS3fDOJWOjoQAzszP1E=",
-  "Source": "KuroCMS.Api",
-  "BasePath": "_content/KuroCMS.Api",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
-}
+{"Version":1,"Hash":"lfwijbCJWzSmMhbddqRHcAqVe3awMdTG/w+o/g7w49I=","Source":"KuroCMS.Api","BasePath":"_content/KuroCMS.Api","Mode":"Default","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

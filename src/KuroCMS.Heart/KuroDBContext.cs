@@ -59,6 +59,7 @@ public class KuroDBContext(DbContextOptions<KuroDBContext> options) : DbContext(
        entity.HasIndex(e => e.Email).IsUnique();
      });
 
+    // Configure many-to-many Post Category
 
   }
 }

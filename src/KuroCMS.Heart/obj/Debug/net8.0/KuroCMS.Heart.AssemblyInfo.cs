@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KuroCMS.Heart")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1dd33e6e5ed1614b874c11780c49a0cddbbfaff")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e77aa02fcccfba1750b816c712132afc29888a96")]
 [assembly: System.Reflection.AssemblyProductAttribute("KuroCMS.Heart")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KuroCMS.Heart")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,12 @@
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\bin\Debug\net8.0\KuroCMS.Core.deps.json
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\bin\Debug\net8.0\KuroCMS.Core.dll
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\bin\Debug\net8.0\KuroCMS.Core.pdb
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.AssemblyInfoInputs.cache
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.AssemblyInfo.cs
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.csproj.CoreCompileInputs.cache
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.sourcelink.json
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.dll
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\refint\KuroCMS.Core.dll
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\KuroCMS.Core.pdb
+C:\Users\jl.asis\KuroCMS\src\KuroCMS.Core\obj\Debug\net8.0\ref\KuroCMS.Core.dll
